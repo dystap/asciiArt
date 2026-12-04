@@ -21,7 +21,7 @@ def image_to_ascii_art(image_path, output_width):
         
 
     
-image_path = "img/test.png"
+image_path = "img/placeholder.png" #replace and put your image name
 output_width = 100
 
 image_to_ascii_art(image_path, output_width)
