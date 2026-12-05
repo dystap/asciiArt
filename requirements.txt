@@ -1,2 +1,3 @@
 pillow
-opencv-python
+# opencv-python
+streamlit

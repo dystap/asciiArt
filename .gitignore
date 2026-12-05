@@ -10,3 +10,8 @@ venv.bak/
 
 #weird ass files
 
+
+#for this specific repo only
+others/
+video/
+img/
